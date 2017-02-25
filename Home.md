@@ -1,0 +1,1 @@
+- In this repository, the supplemented debug routines can be turn on/off with ``-DDEBUG`` during the compilation. For instance, ``make test CFLAGS=-DDEBUG``. 
